@@ -69,16 +69,7 @@ I build full-stack web applications with **React.js, Node.js, Express.js, and Mo
 
 ---
 
-## 📊 GitHub Stats
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mayurpanchbhai&show_icons=true&locale=en&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=mayurpanchbhai&layout=compact&locale=en&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=mayurpanchbhai&hide_border=true" alt="GitHub streak" />
-</p>
 
 ---
 
