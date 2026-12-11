@@ -17,7 +17,6 @@
 I build full-stack web applications with **React.js, Node.js, Express.js, and MongoDB**. I have worked as a React Developer Intern on a live HRMS application, and I now work as a freelance full-stack developer under the **Symmify** brand.
 
 - 🔭 Building **Symmify Store**, a multi-tenant e-commerce SaaS platform for clothing brands
-- 🌱 Currently learning **TypeScript, Next.js, Docker, and PostgreSQL**
 - 💼 Open to full-time **MERN Stack / React Developer** roles
 - 📫 Reach me at **mayurpanchbhai21@gmail.com**
 
